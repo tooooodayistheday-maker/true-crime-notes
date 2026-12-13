@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://crime.tooooodayistheday.com/sitemap.xml
