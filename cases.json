@@ -1,6 +1,47 @@
 {
   "data": [
     {
+      "id": "016-times-bakery",
+      "number": "016",
+      "title": "Times Bakery偽鈔案：一條沒有接齊的線",
+      "country": "澳洲",
+      "location": "全國流通鈔券",
+      "years": "1966—1996",
+      "region": "world",
+      "published_at": "2026-12-15T20:01:47.909977+08:00",
+      "reviewed_at": "2026-12-15T19:02:12.190464+08:00",
+      "story": [
+        "【新鈔還不到一年】\n1966年，澳洲剛換上十進位貨幣，年底就出現大量十元偽鈔。這起後來被稱為Times Bakery的案件，名字來自鈔票上的建築圖樣，並非麵包店遭搶。\n\n線索藏在印刷細節裡：建築橫線沒有像真鈔那樣與垂直邊緣接齊。",
+        "【先理解換鈔背景】\n澳洲皇家鑄幣廠記載，1966年2月14日正式改制。原本一先令等於十二便士、一英鎊等於二十先令；新制度以一元等於一百分計算。\n\n政府從1965年就透過宣傳協助民眾認識新貨幣。民眾正在學習新鈔時，偽鈔也進入了流通。",
+        "【先進防偽仍有缺口】\n澳洲央行回顧指出，新鈔使用凸版觸感的凹版印刷與嵌入紙張的金屬安全線，當時被認為難以仿造，卻仍遭到挑戰。\n\nTimes Bakery這個稱呼指向可辨識的圖樣差異；本文不重製鈔券，也不把一個細節當成適用所有年代鈔票的驗真公式。",
+        "【估計不是清點總數】\n央行文章引述當時警方估計，流入市面的偽鈔面額約一百萬澳元。這是當時估計，不能寫成法院確認的犯罪所得或精確損失。\n\n同一回顧記錄，1967年十名被告遭逮捕起訴，最終七人獲罪入獄。起訴人數與定罪人數必須分開，本文不點名未定罪者。",
+        "【破案後沒有立刻消失】\n央行回顧仍引用1977年商店出現這批偽鈔的報導。有人入獄，不等於已流出的每一張鈔票都被收回。\n\n這份材料沒有提供可供本文逐一核對的完整判決與現況；因此敘事停在文獻可確認的結果，不補寫今日刑期或個人下落。",
+        "【另一條線走進實驗室】\n央行記載，這起事件也推動它資助CSIRO研究更安全的鈔券。央行另一份發行史記錄，雙方共同研發後，澳洲於1988年1月發行十元塑膠紀念鈔。\n\n從紙張改到聚合物，是研究與發行制度的後續，不是1967年判決當年就完成的改革。",
+        "【二十二年後的鈔券】\n1988年的紀念鈔之後，澳洲在1992至1996年間逐步推出完整的塑膠鈔券系列，取代原本的十進位紙鈔。\n\n本文是歷史回顧：1966年的偽鈔、1967年的起訴，以及後來的材料革新各有時間位置。它沒有在今天出現新破案進展；一條沒有接齊的線，留下的是辨識線索與長期制度回應。"
+      ],
+      "sources": [
+        {
+          "label": "澳洲央行｜偽鈔歷史回顧（2019）",
+          "url": "https://www.rba.gov.au/publications/bulletin/2019/sep/a-brief-history-of-currency-counterfeiting.html",
+          "locator": "Australian Counterfeiting in the Decimal Era"
+        },
+        {
+          "label": "澳洲皇家鑄幣廠｜十進位貨幣",
+          "url": "https://www.ramint.gov.au/collect/coin-production/decimal-currency"
+        },
+        {
+          "label": "澳洲央行｜鈔券發行史",
+          "url": "https://www.banknotes.rba.gov.au/australias-banknotes/history/",
+          "locator": "Decimal Currency and Polymer Technology"
+        }
+      ],
+      "threads_url": "https://www.threads.com/@tooooodayistheday/post/Dg9-ox-k6KI",
+      "images": [
+        "images/016-times-bakery/cover.jpg",
+        "images/016-times-bakery/timeline.jpg"
+      ]
+    },
+    {
       "id": "015-maple-syrup",
       "number": "015",
       "title": "楓糖漿竊案：桶裡的水與帳上的錢",
@@ -589,6 +630,6 @@
       ]
     }
   ],
-  "total": 15,
-  "updated_at": "2026-12-14T20:01:40.466809+08:00"
+  "total": 16,
+  "updated_at": "2026-12-15T20:01:47.909977+08:00"
 }
