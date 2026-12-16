@@ -1,6 +1,49 @@
 {
   "data": [
     {
+      "id": "017-mona-lisa",
+      "number": "017",
+      "title": "蒙娜麗莎失竊案：一封信讓畫作重現",
+      "country": "法國",
+      "location": "巴黎・羅浮宮",
+      "years": "1911—1914",
+      "region": "world",
+      "published_at": "2026-12-16T20:01:46.011331+08:00",
+      "reviewed_at": "2026-12-16T19:02:13.635357+08:00",
+      "story": [
+        "【消失的畫作】\n1911年8月21日，蒙娜麗莎從巴黎羅浮宮失竊。館方回顧記載，消息傳開、有人懸賞，畫作卻仍失去下落超過兩年。\n\n讓案件出現轉折的線索，後來出現在義大利：一名古董商收到了一封提議出售畫作的信。",
+        "【信上的化名】\n佛羅倫斯國家檔案館保存的材料指出，1913年11月24日，Vincenzo Peruggia以Leonard V.署名，寫信給古董商Alfredo Geri。他是曾在羅浮宮工作的玻璃工。\n\n信件把交易與讓畫作回到義大利連在一起；這是來信者的說法，不能直接當成法院認定的唯一動機。",
+        "【交易前先驗畫】\n通信之後，Peruggia於12月10日抵達佛羅倫斯，住進Hotel Tripoli。隔天，他帶Geri與烏菲茲美術館館長Giovanni Poggi前往旅館，從箱子取出畫作。\n\nPoggi初步認為可能是真跡，提出帶回烏菲茲進一步檢查。真正的轉折，是畫作得以交由館方查驗，而非僅憑賣方承諾成交。",
+        "【看畫與逮捕是兩天】\n檔案館的時間線將兩個節點分開：12月11日查看畫作，12日下午Peruggia遭警方逮捕。13日，Poggi致函警察機關，說明畫作已在烏菲茲，供司法機關處置。\n\n因此「尋回」不能把驗畫、逮捕和正式返還全壓成同一刻；來源所稱的事件節點，需要逐項辨認。",
+        "【返還之前先展出】\n畫作於12月14日至18日在烏菲茲公開展出。21日，官方返還儀式在羅馬法國使館舉行；之後畫作仍在義大利展示，月底才啟程返法。\n\n正式交還與實際運送各有日期，並不互相排斥。本文依檔案館記錄描述這段程序，不把一場儀式寫成畫作當天已掛回巴黎展牆。",
+        "【判刑也有兩個階段】\n國家檔案館記載，1914年一審認定Peruggia有罪，判一年十五日。七月上訴後減為七月八日，並記載羈押已抵滿刑期。\n\n上訴日期存在頁內差異：正文寫27日，文末判決文件標示29日，因此本文只寫七月。這兩個刑期屬不同審級，不能任選一個當作全部司法結果。",
+        "【不把自述寫成定論】\n檔案館的審判說明指出，判決並不接受純粹、無私的愛國動機說法，並以信件與出售行為討論牟利目的。本文只轉述司法材料，不虛構人物心理，也不點名未定罪的其他人。\n\n這是1911至1914年的歷史案件回顧。畫作已尋回、返還並留下司法結果；今天的整理不是新破案，也沒有新的嫌疑人指控。"
+      ],
+      "sources": [
+        {
+          "label": "羅浮宮｜失竊回顧",
+          "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana"
+        },
+        {
+          "label": "佛羅倫斯國家檔案館｜逮捕",
+          "url": "https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/vincenzo-peruggia"
+        },
+        {
+          "label": "國家檔案館｜返還",
+          "url": "https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/io-sono-e-mi-chiamo-peruggia-vincenzo/monna-lisa-in-italia"
+        },
+        {
+          "label": "國家檔案館｜審判",
+          "url": "https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/io-sono-e-mi-chiamo-peruggia-vincenzo/il-processo"
+        }
+      ],
+      "threads_url": "https://www.threads.com/@tooooodayistheday/post/DhAjb0gk0NJ",
+      "images": [
+        "images/017-mona-lisa/cover.jpg",
+        "images/017-mona-lisa/timeline.jpg"
+      ]
+    },
+    {
       "id": "016-times-bakery",
       "number": "016",
       "title": "Times Bakery偽鈔案：一條沒有接齊的線",
@@ -630,6 +673,6 @@
       ]
     }
   ],
-  "total": 16,
-  "updated_at": "2026-12-15T20:01:47.909977+08:00"
+  "total": 17,
+  "updated_at": "2026-12-16T20:01:46.011331+08:00"
 }
