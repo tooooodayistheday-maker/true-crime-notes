@@ -1,6 +1,47 @@
 {
   "data": [
     {
+      "id": "026-van-gogh",
+      "number": "026",
+      "title": "梵谷博物館失竊案：找回之後",
+      "country": "荷蘭",
+      "location": "阿姆斯特丹",
+      "years": "2002—2019",
+      "region": "world",
+      "published_at": "2026-12-26T20:02:05.614760+08:00",
+      "reviewed_at": "2026-12-26T19:02:31.701203+08:00",
+      "story": [
+        "【兩幅畫留下的空位】\n2002年12月，荷蘭阿姆斯特丹梵谷博物館兩幅畫遭竊。FBI的案件頁列出失竊作品：一幅海景，一幅描繪努南教堂外的人群。\n\n這篇回看失竊、確認真跡到修復的歷史紀錄，不是2026年新發生的竊案，也不重現闖入方法。",
+        "【先確認是哪兩幅】\n館方2016年年報列出《斯海弗寧恩海景》（1882）與《離開努南改革宗教堂的會眾》（1884／85）。中文題名可能不同，因此查核時另以英文原題核對。\n\n辨認作品的名字與年代，是避免把不同梵谷失竊案混在一起的第一步。",
+        "【來自義大利的消息】\n年報記錄，義大利方面認為找到兩幅失畫，館方專家Nienke Bakker前往拿坡里檢查，確認是真跡。館長並於2016年9月30日在當地記者會說明。\n\n找到看似相同的畫，與完成專業確認，是兩個不同節點；本文不替未具名人士添加身分或犯罪責任。",
+        "【官方舊頁也有時間邊界】\nFBI案件頁仍保留當時兩畫未尋回的敘述；館方2016年年報則記錄在義大利尋獲並確認真跡。\n\n兩頁不是在描述同一時間截面。本文以後續館方紀錄更新畫作去向，不沿用舊頁把它們寫成至今失蹤；也不由簡短舊頁推定任何人的現今司法狀態。",
+        "【尋獲不是修復完成】\n館方2019年年報說，畫作回來後經過詳細檢查、修復，並換上新畫框。同份報告記錄兩畫於2019年4月重新公開展出。\n\n因此，2016年的尋獲與2019年的展出不能合併成同一天。追回物件之後，保存工作仍有自己的時間線。",
+        "【畫面損傷也有紀錄】\n2019年年報另記，兩畫接受去除凡尼斯的處理；海景畫在竊案中受到的損傷，修復時用到3D列印模具。\n\n本文依館方保存紀錄描述這個步驟，不把修復工具當成警方破案證物，也不把修復後展出寫成畫作從未受損。",
+        "【把三個節點分開讀】\n這起案件可確認的脈絡是：2002年失竊、2016年在義大利尋獲並經確認、2019年修復後再展出。\n\n本文交代有日期的館方紀錄，不宣稱2026年的最新展場位置或新增司法結果。兩張卷宗圖卡皆為自製象徵示意，未使用失畫照片或重建犯罪現場。"
+      ],
+      "sources": [
+        {
+          "label": "FBI｜失竊案件舊頁",
+          "url": "https://www.fbi.gov/investigate/transnational-organized-crime/art-crime/fbi-top-ten-art-crimes/van-gogh-museum-robbery"
+        },
+        {
+          "label": "梵谷博物館｜2016年報",
+          "url": "https://www.vangoghmuseum.nl/assets/ec61bcf1-8f88-4c53-9ff8-b6e5d9ed3305/Annual-Report-2016-Van-Gogh-Museum?c=2e667212c0ac97c9f52d2ba0d2b34e16ff8cf05c01d4d351c6dcf1a45a2faad7",
+          "locator": "印刷頁52，尋獲及真跡確認"
+        },
+        {
+          "label": "梵谷博物館｜2019年報",
+          "url": "https://www.vangoghmuseum.nl/assets/8e6ef9a8-137d-41fc-a708-4dbaca58abfd/Annual-Report-2019-Van-Gogh-Museum?c=782834fe17af0fe9477e156d07e19bc85f8f89efc708dbf2439f88669fab3acf",
+          "locator": "印刷頁8及30，Recovered paintings／Conservation"
+        }
+      ],
+      "threads_url": "https://www.threads.com/@tooooodayistheday/post/DhaTYXkkoBT",
+      "images": [
+        "images/026-van-gogh/cover.jpg",
+        "images/026-van-gogh/timeline.jpg"
+      ]
+    },
+    {
       "id": "025-hatton-garden",
       "number": "025",
       "title": "Hatton Garden竊案：鏡頭留下的車",
@@ -1005,6 +1046,6 @@
       ]
     }
   ],
-  "total": 25,
-  "updated_at": "2026-12-25T20:01:42.765968+08:00"
+  "total": 26,
+  "updated_at": "2026-12-26T20:02:05.614760+08:00"
 }
